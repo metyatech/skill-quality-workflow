@@ -1,20 +1,5 @@
 # Contributing
 
-Thank you for your interest in contributing to `skill-quality-workflow`.
+Keep changes focused on test-scenario and coverage design for changed behavior. Preserve the distinction between this skill's test-design guidance and the global `quality-and-verification` rules.
 
-## Development setup
-
-```bash
-git clone https://github.com/metyatech/skill-quality-workflow.git
-cd skill-quality-workflow
-```
-
-## Submitting changes
-
-1. Fork the repository and create a feature branch.
-2. Add or update tests for any changed behavior.
-3. Open a pull request with a clear description of the change.
-
-## Scope
-
-This skill covers **quality management procedures**. Please keep PRs scoped to testing strategies, defect fixing workflows, and root cause analysis.
+Run the repository's existing Markdown validation and composed-instruction freshness check before committing. Behavior-changing code, if introduced, needs verification appropriate to its risk.

@@ -1,29 +1,12 @@
 # skill-quality-workflow
 
-An [Agent Skill](https://agentskills.io) for test coverage methodology and
-defect handling workflows.
+An [Agent Skill](https://agentskills.io) for designing test scenarios and coverage for changed behavior.
 
-## What it does
+## Usage
 
-Provides guidance for:
+Use `quality-workflow` when designing test scenarios or coverage for changed behavior. It helps choose scenario matrices for complex changes, golden or snapshot tests for stable contracts, deterministic synchronization, and verification evidence appropriate to the affected surfaces.
 
-- **Test coverage methodology** — what to cover (boundaries, state
-  transitions, integration points), how to structure tests (snapshot/golden
-  tests, test matrices), and how to handle nondeterminism
-- **External contract surface verification** — derive a changed
-  user-visible surface matrix from docs/specs/help/UI/API and
-  require direct evidence for each changed surface item
-- **Feedback loops and root causes** — defect root-cause classification,
-  upstream prevention, and feedback-loop improvement
-- **Verification reporting discipline** — keep detailed AC/evidence tracking
-  internally while defaulting normal user-facing completion reports to concise
-  summaries unless detailed proof is requested
-
-## When it triggers
-
-- Writing tests or designing test coverage
-- Handling defect fixes or performing root-cause analysis
-- Creating test matrices or choosing between unit/integration/E2E tests
+See [SKILL.md](SKILL.md) for the workflow. Mandatory verification requirements are defined by the global `quality-and-verification` rules.
 
 ## Installation
 
@@ -33,4 +16,4 @@ npx skills add metyatech/skill-quality-workflow --yes --global
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
