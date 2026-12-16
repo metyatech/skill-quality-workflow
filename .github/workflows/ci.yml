@@ -11,21 +11,19 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: "20"
+          node-version: "24"
 
       - name: Install dependencies
         run: npm install -g markdownlint-cli compose-agentsmd
 
       - name: Run markdownlint
-        run: markdownlint **/*.md --ignore node_modules --ignore AGENTS.md
+        run: markdownlint '**/*.md' --ignore node_modules --ignore AGENTS.md
 
       - name: Verify AGENTS.md is up to date
-        run: |
-          compose-agentsmd --compose
-          git diff --exit-code AGENTS.md
+        run: compose-agentsmd check
 
