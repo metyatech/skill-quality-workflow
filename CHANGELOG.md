@@ -7,15 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-16
+
+### Added
+
+- Independent acceptance design and fresh-context review procedures for
+  consequential software changes, including evidence reuse after repairs.
+
 ### Changed
 
-- Clarified that quality-workflow keeps `AC -> evidence` tracking internally
-  for every state-changing task, while normal user-facing final reports stay
-  concise unless the user requests detailed proof or higher-priority rules
-  require path-specific evidence
-- Added explicit external contract surface verification guidance so agents
-  enumerate changed user-visible surfaces, build a small surface matrix, and
-  include direct checks for discoverability surfaces such as CLI help, usage,
-  version, schema, and equivalent documented entry points
+- Use a compact criteria-to-check map for complex verification.
+- Check help, usage, version and schema when they are part of the changed
+  external contract.
 
 ## [0.1.0] - Initial release

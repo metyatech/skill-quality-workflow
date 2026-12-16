@@ -1,6 +1,6 @@
 ---
 name: quality-workflow
-description: Use when designing test scenarios or coverage for changed behavior.
+description: Use when designing test scenarios or coverage for changed behavior, designing independent acceptance, or reviewing a candidate independently.
 ---
 
 # Quality workflow
@@ -20,3 +20,5 @@ When an environment prevents checks, report unavailable coverage and why. If mis
 For complex verification spanning multiple criteria or changed surfaces, keep a concise internal map from criteria to checks and outcomes. Simple tasks need no mapping or report artifact.
 
 For CLI or API changes, check help, usage, version, or schema only when those discoverability surfaces are part of the changed contract.
+
+For independent acceptance design or independent review, use [the assurance procedure](references/independent-assurance.md).
