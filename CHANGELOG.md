@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.2] - 2026-12-17
+
+- Check the reviewer verdict after a Codex wait returns on agent activity.
+
 ## [0.3.1] - 2026-12-17
 
 - Use focused checks and early review when they can avoid repeating costly

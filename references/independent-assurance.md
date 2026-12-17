@@ -41,6 +41,9 @@
 4. Report PASS, FAIL or NOT RUN against the obligations. A missing, uncertain
    or failing required check leaves acceptance open. Reuse evidence only when
    its relevant inputs and execution conditions still match.
+   When a Codex wait returns on agent activity, check the reviewer's status
+   and verdict. Continue waiting while the reviewer is active with a verdict
+   pending. Record an unresolved review if it cannot finish.
 5. Give actionable findings to the existing implementer when viable. After a
    change, rerun affected checks and ask the reviewer to recheck affected
    findings and evidence. Escalate with the evidence from failed approaches
